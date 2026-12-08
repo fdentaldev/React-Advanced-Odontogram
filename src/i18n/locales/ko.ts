@@ -338,6 +338,7 @@ const ko: Record<string, string> = {
   "language.fr": "🇫🇷 프랑스어",
   "language.ja": "🇯🇵 일본어",
   "language.ko": "🇰🇷 한국어",
+  "language.id": "🇮🇩 인도네시아어",
   "numbering.label": "치식 표기",
   "numbering.fdi": "FDI - ISO 3950",
   "numbering.universal": "유니버설 - 미국",

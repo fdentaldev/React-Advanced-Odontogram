@@ -90,6 +90,15 @@ describe("i18n: load first, switch second", () => {
     expect(i.t("credits.close")).toBe("Bezárás");
   });
 
+  it("loads Indonesian as a separate locale and makes its strings available", async () => {
+    const i = await freshI18n();
+    expect(i.isLanguageLoaded("id")).toBe(false);
+    await i.setI18nLanguage("id");
+    expect(i.isLanguageLoaded("id")).toBe(true);
+    expect(i.getI18nLanguage()).toBe("id");
+    expect(i.t("credits.close")).toBe("Tutup");
+  });
+
   it("a loaded language still switches synchronously, as it always did", async () => {
     const i = await freshI18n();
     await i.setI18nLanguage("hu");

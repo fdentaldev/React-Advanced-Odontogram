@@ -335,6 +335,7 @@ const hu: Record<string, string> = {
   "language.fr": "🇫🇷 Francia",
   "language.ja": "🇯🇵 Japán",
   "language.ko": "🇰🇷 Koreai",
+  "language.id": "🇮🇩 Indonéz",
   "numbering.label": "Számozás",
   "numbering.fdi": "FDI - ISO 3950",
   "numbering.universal": "Universal - USA",

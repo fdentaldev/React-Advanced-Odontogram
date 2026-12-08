@@ -21,6 +21,7 @@ import { describe, it, expect, vi, beforeEach } from "vitest";
 import { createElement } from "react";
 import { render, cleanup, fireEvent } from "@testing-library/react";
 import { OdontogramProvider, ToothControlsSurface } from "../App";
+import { LANGUAGES } from "../i18n/languages";
 import {
   __resetChartStateForTest,
   setNumberingSystem,
@@ -230,7 +231,7 @@ describe("DX-2 Task 4: diagnoses i18n keys present in all languages", () => {
   const CARD_KEYS = ["card.diagnoses", "diagnoses.add", "diagnoses.suppress", "diagnoses.added", "diagnoses.noCode",
     "diagnoses.excludeHint", "diagnoses.includeHint", "diagnoses.delete", "diagnoses.deleteHint"];
   const ALL_KEYS = [...CARD_KEYS, ...TOOTH_LEVEL_DX_KEYS.map((k) => `dx.${k}`)];
-  const ALL_LANGUAGES = ["hu", "en", "de", "es", "it", "sk", "pl", "ru", "pt-br", "zh", "ar", "fr"] as const;
+  const ALL_LANGUAGES = LANGUAGES;
 
   it("matches the real TOOTH_LEVEL_DX_KEYS set (DX_CODES minus periodontitis/gingivitis)", async () => {
     const { TOOTH_LEVEL_DX_KEYS: real } = await import("../odontogram");

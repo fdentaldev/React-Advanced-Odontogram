@@ -39,7 +39,7 @@ export async function loadPdfFont(lang: string): Promise<PdfFont> {
     const { registerKoreanFont, PDF_FONT_KR } = await import("./notoKR");
     return { family: PDF_FONT_KR, register: registerKoreanFont, transform: (s) => s };
   }
-  // hu, en, de, es, it, sk, pl, ru, pt-br, fr — Latin + Cyrillic.
+  // hu, en, de, es, it, sk, pl, ru, pt-br, fr, id — Latin + Cyrillic.
   const { registerRobotoFont, PDF_FONT_FAMILY } = await import("./roboto");
   return { family: PDF_FONT_FAMILY, register: registerRobotoFont, transform: (s) => s };
 }

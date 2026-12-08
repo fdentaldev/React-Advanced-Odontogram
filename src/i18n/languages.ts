@@ -20,15 +20,16 @@
  * | fr    | French                |
  * | ja    | Japanese              |
  * | ko    | Korean                |
+ * | id    | Indonesian            |
  *
  * The strings themselves live one file per language in `./locales/`. Only
  * English is bundled statically; every other language is a separate chunk
  * fetched the first time it is selected (see `./loader.ts`).
  */
-export type Language = "hu" | "en" | "de" | "es" | "it" | "sk" | "pl" | "ru" | "pt-br" | "zh" | "ar" | "fr" | "ja" | "ko";
+export type Language = "hu" | "en" | "de" | "es" | "it" | "sk" | "pl" | "ru" | "pt-br" | "zh" | "ar" | "fr" | "ja" | "ko" | "id";
 
 /** Every supported language, in the order the language menu lists them. */
-export const LANGUAGES: readonly Language[] = ["hu", "en", "de", "es", "it", "sk", "pl", "ru", "pt-br", "zh", "ar", "fr", "ja", "ko"];
+export const LANGUAGES: readonly Language[] = ["hu", "en", "de", "es", "it", "sk", "pl", "ru", "pt-br", "zh", "ar", "fr", "ja", "ko", "id"];
 
 /** The language every missing key resolves against, and the one the UI starts in. */
 export const FALLBACK_LANGUAGE: Language = "en";

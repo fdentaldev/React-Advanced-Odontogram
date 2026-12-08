@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- **Indonesian (`id`) UI language.** The locale is loaded as its own lazy chunk, is selectable from the topbar and Settings, and is included in translation-completeness checks. Indonesian uses the existing Latin PDF font.
+
 ### Fixed
 
 - **Periodontal staging: tooth loss due to periodontitis of 1-4 teeth now gives at least stage III.** The derivation used

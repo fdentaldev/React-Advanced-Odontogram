@@ -31,6 +31,7 @@ import zh from "../i18n/locales/zh";
 import ja from "../i18n/locales/ja";
 import ko from "../i18n/locales/ko";
 import ar from "../i18n/locales/ar";
+import id from "../i18n/locales/id";
 
 const FONT_DIR = path.join(__dirname, "..", "fonts");
 
@@ -180,6 +181,7 @@ const CASES = [
   { lang: "ja", module: "notoJP.ts", table: ja },
   { lang: "ko", module: "notoKR.ts", table: ko },
   { lang: "ar", module: "notoArabic.ts", table: ar },
+  { lang: "id", module: "roboto.ts", table: id },
 ] as const;
 
 describe("embedded PDF fonts cover the locale they serve", () => {

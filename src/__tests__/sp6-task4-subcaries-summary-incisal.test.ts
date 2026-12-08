@@ -30,6 +30,7 @@ import {
   getOdontogramSummary,
 } from "../odontogram";
 import { t, setI18nLanguage } from "../i18n/useI18n";
+import { LANGUAGES } from "../i18n/languages";
 
 describe("isAnteriorTooth (spec §8 anterior set)", () => {
   it("is true for every incisor/canine (11-13, 21-23, 31-33, 41-43)", () => {
@@ -74,7 +75,7 @@ describe("surfaceLabelKey (spec §8 anterior label swap)", () => {
     expect(surfaceLabelKey("nonsense")).toBe("nonsense");
   });
   it("surface.incisal resolves to a real translation in every UI language", () => {
-    for (const lang of ["hu", "en", "de", "es", "it", "sk", "pl", "ru", "pt-br", "zh", "ar", "fr"] as const) {
+    for (const lang of LANGUAGES) {
       const label = t("surface.incisal", lang);
       expect(label).not.toBe("surface.incisal"); // not a raw leaked key
       expect(label.length).toBeGreaterThan(0);

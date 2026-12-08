@@ -5,7 +5,7 @@
 # 🦷 React Advanced Odontogram
 
 [![Download](https://img.shields.io/badge/Download-React--Odontogram--Modul-blue?style=for-the-badge&logo=github)](https://github.com/ZoliQua/React-Advanced-Odontogram/releases)
-[![Version](https://img.shields.io/badge/version-2.9.0-green?style=for-the-badge)](https://github.com/ZoliQua/React-Advanced-Odontogram)
+[![Version](https://img.shields.io/badge/version-2.10.0-green?style=for-the-badge)](https://github.com/ZoliQua/React-Advanced-Odontogram)
 [![npm](https://img.shields.io/npm/v/react-advanced-odontogram?style=for-the-badge&logo=npm&color=CB3837)](https://www.npmjs.com/package/react-advanced-odontogram)
 [![License](https://img.shields.io/badge/license-MIT-orange?style=for-the-badge)](https://github.com/ZoliQua/React-Advanced-Odontogram/blob/main/LICENSE)
 [![DOI](../src/assets/zenodo.21156787.svg)](https://doi.org/10.5281/zenodo.21156787)
@@ -15,7 +15,7 @@
 
 ---
 
-> 🌐 **Languages:**  🇬🇧 [English](README-en.md) | 🇪🇸 [Español](README-es.md) | 🇩🇪 [Deutsch](README-de.md) | 🇭🇺 [Magyar](README-hu.md) | 🇮🇹 [Italiano](README-it.md) | 🇸🇰 [Slovenčina](README-sk.md) | 🇵🇱 [Polski](README-pl.md) | 🇷🇺 [Русский](README-ru.md) | 🇧🇷 [Português (BR)](README-pt-br.md) | 🇸🇦 [العربية](README-ar.md) | 🇨🇳 [简体中文](README-zh.md) | 🇫🇷 [Français](README-fr.md) | 🇯🇵 [日本語](README-ja.md) | 🇰🇷 [한국어](README-ko.md)
+> 🌐 **Languages:**  🇬🇧 [English](README-en.md) | 🇪🇸 [Español](README-es.md) | 🇩🇪 [Deutsch](README-de.md) | 🇭🇺 [Magyar](README-hu.md) | 🇮🇹 [Italiano](README-it.md) | 🇸🇰 [Slovenčina](README-sk.md) | 🇵🇱 [Polski](README-pl.md) | 🇷🇺 [Русский](README-ru.md) | 🇧🇷 [Português (BR)](README-pt-br.md) | 🇸🇦 [العربية](README-ar.md) | 🇨🇳 [简体中文](README-zh.md) | 🇫🇷 [Français](README-fr.md) | 🇯🇵 [日本語](README-ja.md) | 🇮🇩 [Bahasa Indonesia](README-id.md) | 🇰🇷 [한국어](README-ko.md)
 
 ---
 
@@ -83,7 +83,7 @@ import "react-advanced-odontogram/style.css";
 export function Chart() {
   return (
     <OdontogramShell
-      language="ko"          // hu | en | de | es | it | sk | pl | ru | pt-br | ar | zh | fr | ja | ko
+      language="ko"          // hu | en | de | es | it | sk | pl | ru | pt-br | ar | zh | fr | ja | ko | id
       numberingSystem="FDI"  // FDI | Universal | Palmer
       darkMode={false}
     />
@@ -270,7 +270,7 @@ export default function OdontogramClient() {
 - ⏳ 이미지 내보내기 중 진행 오버레이
 - 🎓 18단계 대화형 소개 투어
 - 🔢 세 가지 치식 표기(FDI, 유니버설, 팔머)
-- 🌐 다국어 지원 — 14개 UI 언어(HU/EN/DE/ES/IT/SK/PL/RU/PT-BR/AR/ZH/FR/JA/KO)와 언어 전환기. 아랍어는 UI를 오른쪽에서 왼쪽으로 그리고 치식/치주 차트는 왼쪽에서 오른쪽으로 고정합니다(기계 번역이며 AR/ZH/FR/JA/KO는 모국어 화자 검토 대기 중입니다). 주 번들에는 영어만 들어갑니다 — 다른 모든 언어는 별도 청크로, 처음 선택될 때 받아옵니다
+- 🌐 다국어 지원 — 14개 UI 언어(HU/EN/DE/ES/IT/SK/PL/RU/PT-BR/AR/ZH/FR/JA/KO/ID)와 언어 전환기. 아랍어는 UI를 오른쪽에서 왼쪽으로 그리고 치식/치주 차트는 왼쪽에서 오른쪽으로 고정합니다(기계 번역이며 AR/ZH/FR/JA/KO는 모국어 화자 검토 대기 중입니다). 주 번들에는 영어만 들어갑니다 — 다른 모든 언어는 별도 청크로, 처음 선택될 때 받아옵니다
 - 🌗 토글 버튼이 있는 다크 모드 지원(단독 또는 상위 앱이 제어)
 - 🎨 CSS 사용자 정의 속성(`--odon-*`)을 통한 테마 설정(`themeConfig` prop)
 - 📱 모바일 터치 UX: 탭하면 확대되는 팝오버, 길게 눌러 여는 컨텍스트 메뉴, 핀치 줌, WCAG 44px 터치 영역, 치열궁 전환 내비게이션
@@ -299,7 +299,7 @@ export default function OdontogramClient() {
 - 🎛️ 컨트롤과 상태 패널
 - 🎨 SVG 레이어링 엔진과 템플릿
 - 🔢 치아 번호와 라벨 매핑(FDI/유니버설/팔머)
-- 🌐 현지화 — 14개 UI 언어(HU/EN/DE/ES/IT/SK/PL/RU/PT-BR/AR/ZH/FR/JA/KO). 아랍어(RTL) 포함
+- 🌐 현지화 — 14개 UI 언어(HU/EN/DE/ES/IT/SK/PL/RU/PT-BR/AR/ZH/FR/JA/KO/ID). 아랍어(RTL) 포함
 - 💾 상태 내보내기/가져오기
 - 📋 상태 추가 프리셋: 미리 정의된 수복 템플릿
 - 🎨 테마 설정: `--odon-*` CSS 속성으로 조정할 수 있는 색상 팔레트
@@ -633,7 +633,7 @@ npm run docs           # TypeDoc 문서를 docs/에 생성
 
 | Prop | 타입 | 기본값 | 설명 |
 |---|---|---|---|
-| `language` | `string` | `'hu'` | UI 언어(hu/en/de/es/it/sk/pl/ru/pt-br/ar/zh/fr/ja/ko) |
+| `language` | `string` | `'hu'` | UI 언어(hu/en/de/es/it/sk/pl/ru/pt-br/ar/zh/fr/ja/ko/id) |
 | `onLanguageChange` | `(lang) => void` | — | 언어가 바뀔 때의 콜백 |
 | `numberingSystem` | `string` | `'FDI'` | 치식 표기(FDI/유니버설/팔머) |
 | `onNumberingChange` | `(system) => void` | — | 치식 표기가 바뀔 때의 콜백 |
@@ -854,7 +854,7 @@ enablePersistence({
 - `src/plugin.ts` - `OdontogramPlugin` 타입, `PluginLayer`, `getQuadrant()`, `LAYER_Z` z-index 우선순위
 - `src/theme.ts` - `OdontogramThemeConfig` 타입과 `applyThemeConfig()` 유틸리티
 - `src/status_extras.ts` - 34가지 미리 정의된 수복 템플릿(브리지, 의치, 바 구조)
-- `src/i18n/` - 번역(HU/EN/DE/ES/IT/SK/PL/RU/PT-BR/AR/ZH/FR/JA/KO)과 i18n 훅
+- `src/i18n/` - 번역(HU/EN/DE/ES/IT/SK/PL/RU/PT-BR/AR/ZH/FR/JA/KO/ID)과 i18n 훅
 - `src/utils/numbering.ts` - FDI, 유니버설, 팔머 치식 변환
 - `src/registry/` - 선언적 임상 축 레지스트리: FHIR 필드 매핑, SVG 초기화 집합/불리언 플래그 활성화, 수복물 종류×재료 행렬, UI 선택지 목록(내보내기/가져오기, FHIR, 선택기 UI를 생성하는 단일 진실 공급원)
 - `src/fhir/` - HL7 FHIR R4 내보내기/가져오기: `toFhir.ts`/`fromFhir.ts`, 코드 체계, 필드 매핑, 프리미티브

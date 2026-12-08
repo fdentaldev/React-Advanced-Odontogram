@@ -32,6 +32,7 @@ const LANGUAGE_OPTIONS: { value: Language; labelKey: string }[] = [
   { value: "fr", labelKey: "language.fr" },
   { value: "ja", labelKey: "language.ja" },
   { value: "ko", labelKey: "language.ko" },
+  { value: "id", labelKey: "language.id" },
 ];
 
 export default function OdontogramTopbar() {

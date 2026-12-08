@@ -26,6 +26,7 @@ import {
   computeFillingDefectSummaryLine,
 } from "../odontogram";
 import { t, setI18nLanguage } from "../i18n/useI18n";
+import { LANGUAGES } from "../i18n/languages";
 
 // NOTE: `import.meta.url` is captured here (rather than passed inline as the
 // second argument to `new URL(...)`) because Vite statically pattern-matches
@@ -130,7 +131,7 @@ describe("computeFillingDefectSummaryLine (SP16 Task 1 fillings-panel hint, para
 
 describe("filling.fillingDefectSummarySingle/Multiple resolve in every UI language", () => {
   it("is a non-empty, non-raw-key translation for every supported language", () => {
-    for (const lang of ["hu", "en", "de", "es", "it", "sk", "pl", "ru", "pt-br", "zh", "ar", "fr"] as const) {
+    for (const lang of LANGUAGES) {
       const single = t("filling.fillingDefectSummarySingle", lang, { teeth: "35 (O)" });
       const multiple = t("filling.fillingDefectSummaryMultiple", lang, { teeth: "35 (O), 36 (M)" });
       expect(single).not.toBe("filling.fillingDefectSummarySingle");

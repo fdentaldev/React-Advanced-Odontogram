@@ -270,6 +270,18 @@ describe('App.tsx', () => {
       expect(screen.getByText(/in english/i)).toBeInTheDocument();
     });
 
+    it('renders Indonesian and exposes it in both language selectors', async () => {
+      render(<App language="id" />);
+      expect(screen.getByText(/dalam bahasa indonesia/i)).toBeInTheDocument();
+
+      fireEvent.click(screen.getByRole('button', { name: /Bahasa/i }));
+      expect(await screen.findByRole('menuitemradio', { name: /Bahasa Indonesia/i })).toBeInTheDocument();
+
+      fireEvent.click(screen.getByRole('button', { name: /Pengaturan/i }));
+      const dialog = screen.getByRole('dialog');
+      expect(within(dialog).getByRole('option', { name: /Bahasa Indonesia/i })).toBeInTheDocument();
+    });
+
     it('calls onLanguageChange when language is selected', async () => {
       const onLangChange = vi.fn();
       render(<App language="en" onLanguageChange={onLangChange} />);

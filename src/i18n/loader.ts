@@ -3,7 +3,7 @@
 
 // The UI strings, loaded one language at a time.
 //
-// Fourteen languages would ship in a single ~900 KB module that every app paid
+// Fifteen languages would ship in a single ~900 KB module that every app paid
 // for, whichever language it showed. Now English — the fallback, and the
 // language the UI starts in — is the only locale in the main bundle; each other
 // language is its own chunk, fetched the first time it is selected.
@@ -36,6 +36,7 @@ const LOADERS: Record<Exclude<Language, "en">, () => Promise<{ default: Table }>
   fr: () => import("./locales/fr"),
   ja: () => import("./locales/ja"),
   ko: () => import("./locales/ko"),
+  id: () => import("./locales/id"),
 };
 
 /** Whether a language's strings are available (synchronously) right now. */

@@ -333,6 +333,7 @@ const zh: Record<string, string> = {
   "language.fr": "🇫🇷 法语",
   "language.ja": "🇯🇵 日语",
   "language.ko": "🇰🇷 韩语",
+  "language.id": "🇮🇩 Bahasa Indonesia",
   "numbering.label": "编号系统",
   "numbering.fdi": "FDI - ISO 3950",
   "numbering.universal": "通用 - 美国",

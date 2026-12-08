@@ -333,6 +333,7 @@ const fr: Record<string, string> = {
   "language.fr": "🇫🇷 Français",
   "language.ja": "🇯🇵 Japonais",
   "language.ko": "🇰🇷 Coréen",
+  "language.id": "🇮🇩 Indonésien",
   "numbering.label": "Numérotation",
   "numbering.fdi": "FDI - ISO 3950",
   "numbering.universal": "Universelle - USA",

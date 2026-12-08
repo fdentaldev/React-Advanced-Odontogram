@@ -335,6 +335,7 @@ const ptBr: Record<string, string> = {
   "language.fr": "🇫🇷 Francês",
   "language.ja": "🇯🇵 Japonês",
   "language.ko": "🇰🇷 Coreano",
+  "language.id": "🇮🇩 Indonésio",
   "numbering.label": "Numeração",
   "numbering.fdi": "FDI - ISO 3950",
   "numbering.universal": "Universal - EUA",
